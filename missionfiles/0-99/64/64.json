@@ -1,9 +1,9 @@
 {
   "id": "64",
-  "name": "Brand in keuken",
+  "name": "Brand in keuken (Middel)",
   "place": "",
   "place_array": [],
-  "average_credits": 700,
+  "average_credits": 1940,
   "generated_by": "",
   "icons": [
     "/images/fire_gruen.png",
@@ -13,17 +13,20 @@
   "requirements": {
     "platform_trucks": 1,
     "battalion_chief_vehicles": 1,
+    "water_tankers": 1,
     "firetrucks": 2
   },
   "chances": {
-    "platform_trucks": 80
+    "platform_trucks": 80,
+    "water_tankers": 10
   },
   "additional": {
+    "expansion_missions_ids": [62],
     "filter_id": "firehouse_missions"
   },
   "prerequisites": {
     "main_building": 0,
-    "fire_stations": 2
+    "fire_stations": 7
   },
   "overlay_index": null,
   "base_mission_id": 64,

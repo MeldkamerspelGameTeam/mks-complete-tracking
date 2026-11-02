@@ -1,6 +1,6 @@
 {
   "id": "63",
-  "name": "Brand in keuken",
+  "name": "Brand in keuken (Klein)",
   "place": "",
   "place_array": [],
   "average_credits": 500,
@@ -11,13 +11,11 @@
     "/images/fire_rot.png"
   ],
   "requirements": {
-    "platform_trucks": 1,
     "firetrucks": 1
   },
-  "chances": {
-    "platform_trucks": 10
-  },
+  "chances": {},
   "additional": {
+    "expansion_missions_ids": [64, 62],
     "filter_id": "firehouse_missions"
   },
   "prerequisites": {
