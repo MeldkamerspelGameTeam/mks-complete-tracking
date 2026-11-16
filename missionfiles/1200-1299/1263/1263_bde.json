@@ -1,0 +1,67 @@
+{
+  "id": "1263/bde",
+  "name": "Dijkdoorbraak",
+  "place": "Rivier",
+  "place_array": ["Rivier"],
+  "average_credits": 52190,
+  "generated_by": "",
+  "icons": [
+    "/images/fallingrocks_gruen.png",
+    "/images/fallingrocks_gelb.png",
+    "/images/fallingrocks_rot.png"
+  ],
+  "requirements": {
+    "boats": 8,
+    "platform_trucks": 2,
+    "battalion_chief_vehicles": 4,
+    "mobile_command_vehicles": 2,
+    "elw3": 2,
+    "hazmat_vehicles": 1,
+    "water_tankers": 6,
+    "gwmess": 2,
+    "diver_units": 2,
+    "ovdp": 2,
+    "police_helicopters": 1,
+    "heavy_rescue_vehicles": 4,
+    "spokesman": 1,
+    "mass_casualty": 1,
+    "mass_casualty_advanced": 1,
+    "military_police": 4,
+    "drone_police": 1,
+    "firetrucks": 16,
+    "police_cars": 12,
+    "water_rescue": 6
+  },
+  "chances": {
+    "nef": 10,
+    "patient_transport": 40
+  },
+  "additional": {
+    "possible_patient": 70,
+    "possible_patient_min": 10,
+    "filter_id": "firehouse_missions",
+    "pump_water_amount": 130000,
+    "patient_specialization_ids": [1, 0],
+    "patient_specialization_captions": [
+      "Algemene Heelkunde",
+      "Interne Geneeskunde"
+    ],
+    "patient_specializations": "Algemene Heelkunde, Interne Geneeskunde"
+  },
+  "prerequisites": {
+    "main_building": 0,
+    "wasserrettung": 8,
+    "water_rescue_2": 12,
+    "rescue_stations": 25,
+    "police_stations": 10,
+    "police_helicopter_stations": 1,
+    "mass_casualty_count": 1,
+    "military_police": 2,
+    "drone_police": 1,
+    "fire_stations": 44
+  },
+  "overlay_index": null,
+  "base_mission_id": 1263,
+  "additive_overlays": "bde",
+  "mission_categories": ["fire", "water_rescue_specialization", "water_rescue"]
+}

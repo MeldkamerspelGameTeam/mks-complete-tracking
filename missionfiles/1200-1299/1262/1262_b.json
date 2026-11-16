@@ -1,0 +1,48 @@
+{
+  "id": "1262/b",
+  "name": "Dijk dreigt door te breken",
+  "place": "Rivier",
+  "place_array": ["Rivier"],
+  "average_credits": 11290,
+  "generated_by": "",
+  "icons": [
+    "/images/fallingrocks_gruen.png",
+    "/images/fallingrocks_gelb.png",
+    "/images/fallingrocks_rot.png"
+  ],
+  "requirements": {
+    "boats": 1,
+    "platform_trucks": 1,
+    "battalion_chief_vehicles": 2,
+    "mobile_command_vehicles": 1,
+    "elw3": 1,
+    "water_tankers": 3,
+    "diver_units": 1,
+    "ovdp": 1,
+    "police_helicopters": 1,
+    "heavy_rescue_vehicles": 2,
+    "spokesman": 1,
+    "drone_fire": 1,
+    "firetrucks": 6,
+    "police_cars": 4
+  },
+  "chances": {},
+  "additional": {
+    "expansion_missions_ids": [1263],
+    "filter_id": "firehouse_missions"
+  },
+  "prerequisites": {
+    "main_building": 0,
+    "wasserrettung": 2,
+    "water_rescue_2": 2,
+    "police_stations": 5,
+    "police_helicopter_stations": 1,
+    "bereitschaftspolizei": 1,
+    "drone_fire": 1,
+    "fire_stations": 20
+  },
+  "overlay_index": null,
+  "base_mission_id": 1262,
+  "additive_overlays": "b",
+  "mission_categories": ["fire", "water_rescue_specialization", "water_rescue"]
+}
