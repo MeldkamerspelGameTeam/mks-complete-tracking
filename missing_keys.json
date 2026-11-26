@@ -5,6 +5,9 @@
   "allow_rw_instead_of_lf",
   "allow_traffic_car_instead_of_fustw",
   "allow_without_poi",
+  "fire_boat",
+  "fire_boat_docks",
+  "fire_extinguisher_robot",
   "patient_allow_first_responder_chance",
   "pump_water_amount",
   "water_cannon"

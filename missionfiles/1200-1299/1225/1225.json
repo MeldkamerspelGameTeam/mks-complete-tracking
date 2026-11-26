@@ -36,5 +36,5 @@
   "overlay_index": null,
   "base_mission_id": 1225,
   "additive_overlays": "",
-  "mission_categories": ["railway"]
+  "mission_categories": ["railway", "railway_fire"]
 }
