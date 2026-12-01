@@ -17,8 +17,8 @@
   "additional": {
     "filter_id": "firehouse_missions",
     "allow_without_poi": true,
-    "date_start": "2025-12-01T10:00:00Z",
-    "date_end": "2025-12-26T23:59:59+01:00"
+    "date_start": "2026-12-01T10:00:00Z",
+    "date_end": "2026-12-26T23:59:59+01:00"
   },
   "prerequisites": {
     "main_building": 0,
