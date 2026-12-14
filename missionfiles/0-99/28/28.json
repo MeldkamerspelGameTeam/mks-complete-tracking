@@ -1,9 +1,9 @@
 {
   "id": "28",
-  "name": "Brand in landbouwschuur",
+  "name": "Brand in landbouwschuur (Klein)",
   "place": "Boerderij",
   "place_array": ["Boerderij"],
-  "average_credits": 1600,
+  "average_credits": 1430,
   "generated_by": "",
   "icons": [
     "/images/fire_gruen.png",
@@ -12,20 +12,20 @@
   ],
   "requirements": {
     "platform_trucks": 1,
-    "battalion_chief_vehicles": 1,
     "water_tankers": 1,
-    "firetrucks": 2
+    "firetrucks": 1
   },
   "chances": {
-    "platform_trucks": 50,
-    "water_tankers": 20
+    "platform_trucks": 10,
+    "water_tankers": 15
   },
   "additional": {
+    "expansion_missions_ids": [126, 127, 326, 327],
     "filter_id": "firehouse_missions"
   },
   "prerequisites": {
     "main_building": 0,
-    "fire_stations": 4
+    "fire_stations": 7
   },
   "overlay_index": null,
   "base_mission_id": 28,

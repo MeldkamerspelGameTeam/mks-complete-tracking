@@ -1,9 +1,9 @@
 {
   "id": "712",
-  "name": "Brand in hooischuur",
+  "name": "Brand in hooischuur (Middel)",
   "place": "Boerderij",
   "place_array": ["Boerderij"],
-  "average_credits": 2575,
+  "average_credits": 6880,
   "generated_by": "",
   "icons": [
     "/images/fire_gruen.png",
@@ -13,11 +13,14 @@
   "requirements": {
     "platform_trucks": 1,
     "battalion_chief_vehicles": 1,
+    "water_tankers": 1,
     "water_needed": 23000,
-    "firetrucks": 1,
+    "firetrucks": 2,
     "police_cars": 2
   },
-  "chances": {},
+  "chances": {
+    "water_tankers": 50
+  },
   "additional": {
     "expansion_missions_ids": [713, 714],
     "filter_id": "firehouse_missions"
@@ -25,7 +28,7 @@
   "prerequisites": {
     "main_building": 0,
     "police_stations": 2,
-    "fire_stations": 7
+    "fire_stations": 20
   },
   "overlay_index": null,
   "base_mission_id": 712,

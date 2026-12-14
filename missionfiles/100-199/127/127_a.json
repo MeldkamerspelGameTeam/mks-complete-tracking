@@ -1,0 +1,48 @@
+{
+  "id": "127/a",
+  "name": "Brand in landbouwschuur (Groot)",
+  "place": "Boerderij",
+  "place_array": ["Boerderij"],
+  "average_credits": 15000,
+  "generated_by": "",
+  "icons": [
+    "/images/fire_gruen.png",
+    "/images/fire_gelb.png",
+    "/images/fire_rot.png"
+  ],
+  "requirements": {
+    "platform_trucks": 1,
+    "battalion_chief_vehicles": 1,
+    "foam": 1,
+    "mobile_air_vehicles": 1,
+    "hazmat_vehicles": 1,
+    "water_tankers": 2,
+    "gwmess": 1,
+    "water_needed": 40000,
+    "foam_needed": 1500,
+    "firetrucks": 4,
+    "police_cars": 3
+  },
+  "chances": {
+    "patient_transport": 25
+  },
+  "additional": {
+    "possible_patient": 3,
+    "expansion_missions_ids": [326, 327],
+    "filter_id": "firehouse_missions",
+    "patient_specialization_ids": [1],
+    "patient_specialization_captions": ["Algemene Heelkunde"],
+    "patient_specializations": "Algemene Heelkunde"
+  },
+  "prerequisites": {
+    "main_building": 0,
+    "rescue_stations": 8,
+    "police_stations": 3,
+    "fire_support_count": 2,
+    "fire_stations": 36
+  },
+  "overlay_index": null,
+  "base_mission_id": 127,
+  "additive_overlays": "a",
+  "mission_categories": ["fire", "rural"]
+}

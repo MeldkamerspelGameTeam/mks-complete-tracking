@@ -1,9 +1,9 @@
 {
   "id": "711",
-  "name": "Brand in boerderij",
+  "name": "Brand in boerderij (Groot)",
   "place": "Boerderij",
   "place_array": ["Boerderij"],
-  "average_credits": 12540,
+  "average_credits": 14090,
   "generated_by": "",
   "icons": [
     "/images/fire_gruen.png",
@@ -12,34 +12,35 @@
   ],
   "requirements": {
     "platform_trucks": 2,
-    "battalion_chief_vehicles": 2,
-    "mobile_command_vehicles": 1,
-    "elw3": 1,
+    "battalion_chief_vehicles": 1,
     "mobile_air_vehicles": 1,
     "hazmat_vehicles": 1,
-    "gwmess": 3,
-    "ovdp": 1,
+    "water_tankers": 2,
+    "gwmess": 1,
+    "heavy_rescue_vehicles": 1,
     "spokesman": 1,
-    "water_needed": 70000,
-    "firetrucks": 1,
-    "police_cars": 6
+    "water_needed": 35000,
+    "foam_needed": 500,
+    "firetrucks": 4,
+    "police_cars": 3
   },
   "chances": {
-    "patient_transport": 100
+    "patient_transport": 15
   },
   "additional": {
-    "possible_patient": 4,
-    "followup_missions_ids": [1069],
+    "possible_patient": 3,
+    "expansion_missions_ids": [1270, 1271],
     "filter_id": "firehouse_missions",
-    "patient_specialization_ids": [4],
-    "patient_specialization_captions": ["Traumatologie"],
-    "patient_specializations": "Traumatologie"
+    "patient_specialization_ids": [1],
+    "patient_specialization_captions": ["Algemene Heelkunde"],
+    "patient_specializations": "Algemene Heelkunde"
   },
   "prerequisites": {
     "main_building": 0,
-    "rescue_stations": 3,
-    "police_stations": 7,
-    "fire_stations": 25
+    "rescue_stations": 8,
+    "police_stations": 3,
+    "fire_support_count": 1,
+    "fire_stations": 36
   },
   "overlay_index": null,
   "base_mission_id": 711,

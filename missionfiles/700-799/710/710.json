@@ -1,9 +1,9 @@
 {
   "id": "710",
-  "name": "Brand in boerderij",
+  "name": "Brand in boerderij (Middel)",
   "place": "Boerderij",
   "place_array": ["Boerderij"],
-  "average_credits": 5945,
+  "average_credits": 5780,
   "generated_by": "",
   "icons": [
     "/images/fire_gruen.png",
@@ -13,30 +13,27 @@
   "requirements": {
     "platform_trucks": 1,
     "battalion_chief_vehicles": 1,
-    "mobile_command_vehicles": 1,
-    "mobile_air_vehicles": 1,
-    "ovdp": 1,
-    "water_needed": 31000,
-    "firetrucks": 1,
-    "police_cars": 3
+    "water_tankers": 1,
+    "water_needed": 17500,
+    "firetrucks": 2,
+    "police_cars": 2
   },
   "chances": {
-    "patient_transport": 100
+    "patient_transport": 15
   },
   "additional": {
-    "possible_patient": 4,
-    "expansion_missions_ids": [711],
-    "followup_missions_ids": [1069],
+    "possible_patient": 1,
+    "expansion_missions_ids": [711, 1270, 1271],
     "filter_id": "firehouse_missions",
-    "patient_specialization_ids": [4],
-    "patient_specialization_captions": ["Traumatologie"],
-    "patient_specializations": "Traumatologie"
+    "patient_specialization_ids": [1],
+    "patient_specialization_captions": ["Algemene Heelkunde"],
+    "patient_specializations": "Algemene Heelkunde"
   },
   "prerequisites": {
     "main_building": 0,
-    "rescue_stations": 3,
-    "police_stations": 5,
-    "fire_stations": 13
+    "rescue_stations": 1,
+    "police_stations": 2,
+    "fire_stations": 16
   },
   "overlay_index": null,
   "base_mission_id": 710,
