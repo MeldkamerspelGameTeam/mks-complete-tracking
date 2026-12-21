@@ -1,0 +1,56 @@
+{
+  "id": "1269/b",
+  "name": "Brand in boerderij (Grip 2)",
+  "place": "Boerderij",
+  "place_array": ["Boerderij"],
+  "average_credits": 29420,
+  "generated_by": "",
+  "icons": [
+    "/images/fire_gruen.png",
+    "/images/fire_gelb.png",
+    "/images/fire_rot.png"
+  ],
+  "requirements": {
+    "platform_trucks": 3,
+    "battalion_chief_vehicles": 3,
+    "mobile_command_vehicles": 1,
+    "elw3": 1,
+    "mobile_air_vehicles": 1,
+    "hazmat_vehicles": 1,
+    "water_tankers": 3,
+    "gwmess": 3,
+    "ovdp": 1,
+    "heavy_rescue_vehicles": 1,
+    "spokesman": 1,
+    "water_needed": 70000,
+    "foam_needed": 1500,
+    "drone_fire": 1,
+    "firetrucks": 12,
+    "police_cars": 6
+  },
+  "chances": {
+    "patient_transport": 15
+  },
+  "additional": {
+    "possible_patient": 5,
+    "followup_missions_ids": [48, 99, 225, 240, 768, 878, 878, 879, 879],
+    "filter_id": "firehouse_missions",
+    "subsequent_missions_ids": [877],
+    "patient_specialization_ids": [1],
+    "patient_specialization_captions": ["Algemene Heelkunde"],
+    "patient_specializations": "Algemene Heelkunde"
+  },
+  "prerequisites": {
+    "main_building": 0,
+    "rescue_stations": 8,
+    "police_stations": 7,
+    "bereitschaftspolizei": 1,
+    "fire_support_count": 1,
+    "drone_fire": 1,
+    "fire_stations": 74
+  },
+  "overlay_index": null,
+  "base_mission_id": 1269,
+  "additive_overlays": "b",
+  "mission_categories": ["fire", "rural"]
+}
